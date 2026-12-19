@@ -42,8 +42,8 @@ header {
 }
 
 .logo img {
-    width: 48px;
-    height: 48px;
+    width: 55px;
+    height: 55px;
     object-fit: contain;
 }
 
@@ -61,7 +61,7 @@ nav {
     background:
     linear-gradient(90deg, #080a12 10%, rgba(8,10,18,.75), transparent),
     linear-gradient(0deg, #080a12, transparent),
-    url("cinematifli.png") center/cover;
+    url("https://uploads.onecompiler.io/44ysuw63p/45cfec93m/Kids%20Cinema%20logo.png") center/contain no-repeat;
 }
 
 .hero-label {
@@ -162,13 +162,28 @@ footer {
 }
 
 @media(max-width:600px) {
+    header {
+        padding: 10px 4%;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .logo img {
+        width: 45px;
+        height: 45px;
+    }
+
     .hero {
         min-height: 300px;
         padding: 45px 6%;
     }
+
     nav {
         font-size: 12px;
     }
+
     .section {
         padding: 25px 5%;
     }
@@ -180,19 +195,23 @@ footer {
 
 <header>
     <div class="logo">
-        <img src="cinematifli.png" alt="Tifli Cinema">
+        <img src="https://uploads.onecompiler.io/44ysuw63p/45cfec93m/Kids%20Cinema%20logo.png" alt="Tifli Cinema Logo">
         TIFLI CINEMA
     </div>
+
     <nav>HOME &nbsp; | &nbsp; MOVIES</nav>
 </header>
 
 <section class="hero">
     <div class="hero-label">WELCOME TO TIFLI CINEMA</div>
+
     <h1>Movie <span class="gold">Magic.</span></h1>
+
     <p>
         Discover amazing movies and adventures
         in your own cinema world.
     </p>
+
     <button onclick="document.getElementById('movies').scrollIntoView({behavior:'smooth'})">
         ▶ Explore Movies
     </button>
@@ -200,7 +219,6 @@ footer {
 
 <section class="section" id="movies">
     <h2>Featured Movies</h2>
-
     <div class="movies" id="movieList"></div>
 </section>
 
